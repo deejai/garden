@@ -1,0 +1,41 @@
+{
+ "name": "bram-6",
+ "size": 219312832,
+ "pieces": [
+  {
+   "file": "bram-6.gguf.00",
+   "size": 33554432,
+   "sha256": "1c09e98f6d5f780a5cc91809947a1ae6e64d3614558bd9203b09287ad8aaced4"
+  },
+  {
+   "file": "bram-6.gguf.01",
+   "size": 33554432,
+   "sha256": "490b3f62f31d99ecd56edeb46b2c02dff3136ac2b80187ab5b7ab6403508511d"
+  },
+  {
+   "file": "bram-6.gguf.02",
+   "size": 33554432,
+   "sha256": "83a06612d98bcd6323a8db05c8d9ee135893cdf78b49685c80f13f9354b90b31"
+  },
+  {
+   "file": "bram-6.gguf.03",
+   "size": 33554432,
+   "sha256": "11e59d64a2b800b76c27d47920c31b7f84210c55e0e6ef8eabd3d90c169cdf4b"
+  },
+  {
+   "file": "bram-6.gguf.04",
+   "size": 33554432,
+   "sha256": "effe8b54193e285801d758be156b965e42d8717945ecb5422e78987a3e2d89a3"
+  },
+  {
+   "file": "bram-6.gguf.05",
+   "size": 33554432,
+   "sha256": "b7cd4fbe0d5692ec58d3d6d3f6edf673e87e077844d1b3025f334d1e5d8edce9"
+  },
+  {
+   "file": "bram-6.gguf.06",
+   "size": 17986240,
+   "sha256": "2c4e466d8c7044612d35fcb75e1cea9078b2f6f332bbb0132bbd1d057327d5fe"
+  }
+ ]
+}

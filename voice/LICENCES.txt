@@ -1,0 +1,12 @@
+What his voice is made of, and on what terms
+
+phonon/    phonon-tts 0.10.2 by Gradium, https://github.com/gradium-ai/xn-ptts. MIT or Apache 2.0 (both texts are in phonon/).
+           The notices of the parts inside it are in phonon/THIRD_PARTY_LICENSES.md. Changed for this game: worker.js and
+           client.js free the downloaded files at once. The multi-threaded engine is left out.
+model/     Phonon 31M English by Gradium, https://huggingface.co/gradium/phonon-31m-en, revision
+           92741c5b07d085ff840e26fea8ce43110b87852f. Apache 2.0. model.q8.gguf is renamed to phonon-31m.gguf, nothing else changed.
+people/    Voices from https://huggingface.co/gradium/phonon-voices. Apache 2.0. jesse is "Trevor", mortlake is
+           "Old Mortlake", teddy is "Teddy".
+bend.js    Part of this game.
+
+Phonon builds on Pocket TTS and the Mimi codec by Kyutai.

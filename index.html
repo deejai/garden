@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover, interactive-widget=overlays-content">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#a8d6eb">
+<title>TolaniGame</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="page.css">
+<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
+<link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
+
+</head>
+<body>
+<canvas id="canvas" tabindex="-1"></canvas>
+<div id="bar" hidden>
+    <button id="talk" type="button">He can't hear yet: type it</button>
+    <form id="form"><input id="words" type="text" maxlength="200" autocomplete="off" enterkeyhint="send" placeholder="...or type what to do"><button type="submit">Say it</button></form>
+</div>
+<div id="news" hidden></div>
+<div id="start"><h1>Tolani's garden</h1><p id="state">Getting the garden ready...</p><div id="line"><i></i></div><button id="go" type="button" hidden>Go in</button></div>
+<script src="mind.js"></script>
+<script src="ear.js"></script>
+<script src="voice.js"></script>
+<script src="keeper.js"></script>
+<script src="mover.js"></script>
+<script src="index.js"></script>
+<script>window.GODOT = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":18861836,"index.wasm":17835333},"focusCanvas":false,"gdextensionLibs":[],"godotPoolSize":4}; window.THREADS = false;</script>
+<script src="page.js"></script>
+</body>
+</html>
+
